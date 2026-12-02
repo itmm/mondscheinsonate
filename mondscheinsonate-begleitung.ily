@@ -56,7 +56,7 @@ begleitung = {
 		\times 2/3 { cis,\3 gis'\2 b } \times 2/3 { cis,\3 gis'\2 b } |
 % 25
 	\times 2/3 { cis,8\3 fis\2 a } \times 2/3 { cis,\3 fis\2 a }
-		\times 2/3 { bis,\3 fis'\2 a } \times 2/3 { bis,\3 fis'\2 a } |
+		\times 2/3 { bis,\3 fis'\2 a } \times 2/3 { cis,\3 fis\2 a } |
 	\times 2/3 { dis,8\3 fis\2 gis } \times 2/3 { dis\3 fis\2 gis }
 		\times 2/3 { dis\3 fis\2 gis } \times 2/3 { dis\3 fis\2 gis } |
 	\times 2/3 { e8\3 gis\2 cis } \times 2/3 { e,\3 gis\2 cis }

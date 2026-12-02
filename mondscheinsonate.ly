@@ -117,7 +117,7 @@ begleitung = {
 		\times 2/3 { cis, gis' b } \times 2/3 { cis, gis' b }   |
 % 25
 	\times 2/3 { cis,8 fis a } \times 2/3 { cis, fis a }
-		\times 2/3 { bis, fis' a } \times 2/3 { bis, fis' a }  |
+		\times 2/3 { bis, fis' a } \times 2/3 { cis, fis a }  |
 	\times 2/3 { dis,8 fis gis } \times 2/3 { dis fis gis }
 		\times 2/3 { dis fis gis } \times 2/3 { dis fis gis }  |
 	\times 2/3 { e8 gis cis } \times 2/3 { e, gis cis }
