@@ -325,7 +325,7 @@ lower = <<
 
 \book {
 	\score {
-		\new PianoStaff \with { midiInstrument = "acoustic grand" }
+		\new PianoStaff
 			<<
 				\new ChordNames { \akkorde }
 				\new Staff = "upper" \upper
@@ -335,6 +335,17 @@ lower = <<
 		\layout {
 			indent = 0\in
 		}
+	}
+}
+\book {
+	\bookOutputSuffix "piano"
+	\score {
+		\new PianoStaff \with { midiInstrument = "acoustic grand" }
+			<<
+				\new Staff = "upper" \upper
+				\new Staff = "lower" \lower
+			>>
+
 		\midi { }
 	}
 }
